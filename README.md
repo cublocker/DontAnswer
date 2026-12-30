@@ -13,7 +13,13 @@
 ![Players](https://img.shields.io/badge/Players-1–4-black)
 ![Language](https://img.shields.io/badge/Language-Russian-white)
 
-## [⬇ СКАЧАТЬ ИГРУ] [https://github.com/cublocker/DontAnswer/releases]
+<a href="https://github.com/cublocker/DontAnswer/releases/latest">
+  <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ИГРУ-B22222?style=for-the-badge&logo=windows&logoColor=white" height="55">
+</a>
+
+<br>
+
+**Бесплатно • Windows 10/11 • 76 МБ**
 
 </div>
 
