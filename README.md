@@ -63,10 +63,6 @@
 
 ## 📸 Скриншоты
 
-| | |
-|:---:|:---:|
-## 📸 Скриншоты
-
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/03b14f96-610c-48cf-90d5-4cb905cbf5d2" width="49%">
