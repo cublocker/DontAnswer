@@ -13,9 +13,15 @@
 ![Players](https://img.shields.io/badge/Players-1–4-black)
 ![Language](https://img.shields.io/badge/Language-Russian-white)
 
-<a href="https://github.com/cublocker/DontAnswer/releases/latest/download/DA2.zip">
-  <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ИГРУ-B22222?style=for-the-badge&logo=windows&logoColor=white" height="55">
-</a>
+<div align="center">
+  <a href="https://github.com/cublocker/DontAnswer/releases/download/v1.0/DA2.zip">
+    <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ИГРУ-B22222?style=for-the-badge" height="55">
+  </a>
+
+  <br>
+
+  Windows 10/11 • Бесплатно • 76 МБ
+</div>
 
 <br>
 
@@ -59,12 +65,20 @@
 
 | | |
 |:---:|:---:|
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_46_00" src="https://github.com/user-attachments/assets/03b14f96-610c-48cf-90d5-4cb905cbf5d2" />
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_46_02" src="https://github.com/user-attachments/assets/caf48b76-2a68-4340-bb65-435b04ce4c57" />
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_51" src="https://github.com/user-attachments/assets/2c28a764-a944-49d5-958c-ac2312f5270f" />
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_53" src="https://github.com/user-attachments/assets/5818673f-0518-46da-9e03-c116b6860193" />
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_54" src="https://github.com/user-attachments/assets/089ed50b-f31b-48f5-991a-1359e57485a2" />
-<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_59" src="https://github.com/user-attachments/assets/75a495d2-9654-48a2-a7dc-e5d071f8d7ae" />
+## 📸 Скриншоты
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/03b14f96-610c-48cf-90d5-4cb905cbf5d2" width="49%">
+<img src="https://github.com/user-attachments/assets/caf48b76-2a68-4340-bb65-435b04ce4c57" width="49%">
+
+<img src="https://github.com/user-attachments/assets/2c28a764-a944-49d5-958c-ac2312f5270f" width="49%">
+<img src="https://github.com/user-attachments/assets/5818673f-0518-46da-9e03-c116b6860193" width="49%">
+
+<img src="https://github.com/user-attachments/assets/089ed50b-f31b-48f5-991a-1359e57485a2" width="49%">
+<img src="https://github.com/user-attachments/assets/75a495d2-9654-48a2-a7dc-e5d071f8d7ae" width="49%">
+
+</div>
 
 
 ## 💻 Установка
