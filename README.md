@@ -53,8 +53,13 @@
 
 | | |
 |:---:|:---:|
-| ![](screen1.png) | ![](screen2.png) |
-| ![](screen3.png) | ![](screen4.png) |
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_46_00" src="https://github.com/user-attachments/assets/03b14f96-610c-48cf-90d5-4cb905cbf5d2" />
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_46_02" src="https://github.com/user-attachments/assets/caf48b76-2a68-4340-bb65-435b04ce4c57" />
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_51" src="https://github.com/user-attachments/assets/2c28a764-a944-49d5-958c-ac2312f5270f" />
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_53" src="https://github.com/user-attachments/assets/5818673f-0518-46da-9e03-c116b6860193" />
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_54" src="https://github.com/user-attachments/assets/089ed50b-f31b-48f5-991a-1359e57485a2" />
+<img width="880" height="495" alt="Изображение ChatGPT 30 дек  2026 г , 13_45_59" src="https://github.com/user-attachments/assets/75a495d2-9654-48a2-a7dc-e5d071f8d7ae" />
+
 
 ## 💻 Установка
 
