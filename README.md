@@ -13,7 +13,7 @@
 ![Players](https://img.shields.io/badge/Players-1–4-black)
 ![Language](https://img.shields.io/badge/Language-Russian-white)
 
-<a href="https://github.com/cublocker/DontAnswer/releases/latest">
+<a href="https://github.com/cublocker/DontAnswer/releases/latest/download/DA2.zip">
   <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ИГРУ-B22222?style=for-the-badge&logo=windows&logoColor=white" height="55">
 </a>
 
