@@ -3,7 +3,8 @@
 # DON'T ANSWER
 ### НЕ ОТВЕЧАЙ
 
-![Banner](banner.png)
+<img width="1983" height="793" alt="Без имени" src="https://github.com/user-attachments/assets/41871c10-f69a-4b16-b4b4-36e56f6caace" />
+
 
 *«Если ты услышал свой голос из леса — беги».*
 
