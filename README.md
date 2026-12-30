@@ -13,7 +13,7 @@
 ![Players](https://img.shields.io/badge/Players-1–4-black)
 ![Language](https://img.shields.io/badge/Language-Russian-white)
 
-## [⬇ СКАЧАТЬ ИГРУ]([ССЫЛКА_НА_АРХИВ](https://github.com/cublocker/DontAnswer/releases))
+## [⬇ СКАЧАТЬ ИГРУ] [https://github.com/cublocker/DontAnswer/releases]
 
 </div>
 
